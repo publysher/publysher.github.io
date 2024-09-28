@@ -1,22 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="45b258ae-00d4-45c8-9aa2-a6253ac3e170" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/publysher.github.io.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/publysher.github.io.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-04-22-tutorial-creating-tower-defense-game-in.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-04-22-tutorial-creating-tower-defense-game-in.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-04-24-stencyl-tower-defense-2-adding-towers.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-04-24-stencyl-tower-defense-2-adding-towers.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-04-25-stencyl-tower-defense-3-getting-healthy.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-04-25-stencyl-tower-defense-3-getting-healthy.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-05-09-stencyl-tower-defense-4-shooting.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-05-09-stencyl-tower-defense-4-shooting.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-05-10-stencyl-tower-defense-5-choosing-your.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-05-10-stencyl-tower-defense-5-choosing-your.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-05-11-stencyl-tower-defense-6-follow-path.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-05-11-stencyl-tower-defense-6-follow-path.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-05-26-stencyl-tower-defense-7-creating-towers.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-05-26-stencyl-tower-defense-7-creating-towers.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-05-28-stencyl-tower-defense-8-satisfaction.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-05-28-stencyl-tower-defense-8-satisfaction.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/_posts/2012-06-11-stencyl-tower-defense-9-staying-alive.md" beforeDir="false" afterPath="$PROJECT_DIR$/_posts/2012-06-11-stencyl-tower-defense-9-staying-alive.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Gemfile.lock" beforeDir="false" afterPath="$PROJECT_DIR$/Gemfile.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CodeInsightWorkspaceSettings">
+    <option name="optimizeImportsOnTheFly" value="true" />
   </component>
   <component name="FindInProjectRecents">
     <findStrings>
@@ -28,9 +29,16 @@
       <dir>$PROJECT_DIR$</dir>
     </dirStrings>
   </component>
+  <component name="GOROOT" url="file:///usr/local/opt/go/libexec" />
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GoLibraries">
+    <option name="indexEntireGoPath" value="true" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5
+}]]></component>
   <component name="ProjectFrameBounds">
     <option name="y" value="23" />
     <option name="width" value="1920" />
@@ -42,12 +50,30 @@
     <option name="showExcludedFiles" value="false" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
-    <property name="nodejs_interpreter_path.stuck_in_default_project" value="undefined stuck path" />
-    <property name="nodejs_npm_path_reset_for_default_project" value="true" />
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.go.formatter.settings.were.checked": "true",
+    "RunOnceActivity.go.migrated.go.modules.settings": "true",
+    "RunOnceActivity.go.modules.go.list.on.any.changes.was.set": "true",
+    "git-widget-placeholder": "master",
+    "go.import.settings.migrated": "true",
+    "go.sdk.automatically.set": "true",
+    "last_opened_file_path": "/Users/yigalduppen/src/github.com/publysher/publysher.github.io",
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-gosdk-5df93f7ad4aa-df9ad98b711f-org.jetbrains.plugins.go.sharedIndexes.bundled-GO-242.21829.165" />
+        <option value="bundled-js-predefined-d6986cc7102b-7c0b70fcd90d-JavaScript-GO-242.21829.165" />
+      </set>
+    </attachedChunks>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
     <configuration />
   </component>
@@ -64,6 +90,10 @@
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
-    <option name="version" value="2" />
+    <option name="version" value="3" />
+  </component>
+  <component name="VgoProject">
+    <integration-enabled>false</integration-enabled>
+    <settings-migrated>true</settings-migrated>
   </component>
 </project>
