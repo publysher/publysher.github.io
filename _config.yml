@@ -25,6 +25,7 @@ gems:
   - octopress-autoprefixer
   - jekyll-sitemap
   - jekyll-redirect-from
+  - jekyll-feed
 
 plugins:
   - jekyll-redirect-from
