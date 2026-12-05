@@ -1,10 +1,17 @@
-// Powered by Greensock.com gsap/1.19.1/TweenMax.min.js
+// Powered by Greensock.com gsap/3.15.1/gsap.min.js
 
-TweenLite.from(".yigal-payoff", 0.75, {autoAlpha:0, delay:0.2});
-TweenLite.from(".nav", 0.75, {autoAlpha:0, delay:0.2});
-TweenLite.from(".page-balloon", 0.75, {autoAlpha:0, delay:0.2});
-TweenLite.from(".project-items-box", 0.75, {autoAlpha:0, delay:0.2});
-TweenLite.from(".tussenkop", 0.75, {autoAlpha:0, delay:0.2});
-TweenLite.from(".grid", 0.75, {autoAlpha:0, delay:0.2});
+// Not every selector exists on every page; GSAP 3 warns about targets it
+// cannot find, so only animate what is actually on the page.
+function fadeIn(selector, delay) {
+    if (document.querySelector(selector)) {
+        gsap.from(selector, { duration: 0.75, autoAlpha: 0, delay: delay });
+    }
+}
 
-TweenLite.from(".work-grid", 0.75, {autoAlpha:0, delay:0.5});
+fadeIn(".yigal-payoff", 0.2);
+fadeIn(".nav", 0.2);
+fadeIn(".page-balloon", 0.2);
+fadeIn(".tussenkop", 0.2);
+fadeIn(".grid", 0.2);
+
+fadeIn(".work-grid", 0.5);

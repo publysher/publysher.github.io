@@ -2,7 +2,6 @@
 
 	<footer class="footer">
 
-
 			<div class="footer-credits">
 				<address class="footer-adres">
 					<div class="footer-name">{{ site.name }}</div>
@@ -11,40 +10,36 @@
 				</address>
 		    </div>
 
-
-
 		    <div class="footer-social">
-			  <a href="/feed.xml">
-				  <span class="fa-stack fa">
-					  <i class="fa fa-rss fa-stack-2x fa-inverse" style="color:black; font-size: 2em;"></i>
+			  <a href="{{ '/feed.xml' | relative_url }}" aria-label="Atom feed">
+				  <span class="fa-stack">
+					  <i class="fa-solid fa-rss fa-stack-2x fa-inverse" style="color:black; font-size: 2em;"></i>
 				  </span>
 			  </a>
-				<a href="{{ site.github }}" target="_blank">
-			    <span class="fa-stack fa">
-				  <i class="fa fa-github fa-stack-2x fa-inverse" style="color:black; font-size: 2em;"></i>
+				<a href="{{ site.github }}" target="_blank" rel="noopener" aria-label="GitHub">
+			    <span class="fa-stack">
+				  <i class="fa-brands fa-github fa-stack-2x fa-inverse" style="color:black; font-size: 2em;"></i>
 				</span>
 				</a>
-				<a href="{{ site.linkedin }}" target="_blank">
-			    <span class="fa-stack fa">
-			        <i class="fa fa-circle fa-stack-2x"></i>
-			        <i class="fa fa-linkedin fa-stack-1x fa-inverse" style="font-size: 1.2em;"></i>
+				<a href="{{ site.linkedin }}" target="_blank" rel="noopener" aria-label="LinkedIn">
+			    <span class="fa-stack">
+			        <i class="fa-solid fa-circle fa-stack-2x"></i>
+			        <i class="fa-brands fa-linkedin-in fa-stack-1x fa-inverse" style="font-size: 1.2em;"></i>
 			    </span>
 				</a>
-				<a href="{{ site.twitter }}" target="_blank">
-			    <span class="fa-stack fa">
-			        <i class="fa fa-circle fa-stack-2x"></i>
-			        <i class="fa fa-twitter fa-stack-1x fa-inverse" style="font-size: 1.2em;"></i>
+				<a href="{{ site.twitter }}" target="_blank" rel="noopener" aria-label="X">
+			    <span class="fa-stack">
+			        <i class="fa-solid fa-circle fa-stack-2x"></i>
+			        <i class="fa-brands fa-x-twitter fa-stack-1x fa-inverse" style="font-size: 1.2em;"></i>
 			    </span>
 				</a>
 			</div>
-
-
 
 	</footer>
 
 	<div class="bottom-line">
 		<div class="copyright">
-			<p>&copy; {{ site.company }} 2017</p>
+			<p>&copy; {{ site.company }} {{ site.time | date: '%Y' }}</p>
 		</div>
 
 		<div class="disclaimer">

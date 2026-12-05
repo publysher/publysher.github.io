@@ -1,3 +1,6 @@
+@use "functions" as *;
+@use "variables" as *;
+
 /*------------------------------------*\
   #BASICS-COLOR
 \*------------------------------------*/
@@ -152,7 +155,7 @@
   color: $aqua; 
 }
 .bg-aqua {
-  background-color: lighten($aqua, 50%); 
+  background-color: shift($aqua, $lightness: 50%); 
 }
 .border-aqua {
   border-color: $aqua; 
@@ -168,10 +171,10 @@
   color: $blauw; 
 }
 .soft-blauw {
-  color: desaturate(lighten(adjust-hue($blauw, -22), 20%), 25%); 
+  color: shift($blauw, $hue: -22deg, $lightness: 20%, $saturation: -25%); 
 }
 .bg-blauw {
-  background-color: desaturate(lighten(adjust-hue($blauw, -22), 40%), 10%); 
+  background-color: shift($blauw, $hue: -22deg, $lightness: 40%, $saturation: -10%); 
 }
 .border-blauw {
   border-color: $blauw; 
@@ -187,13 +190,13 @@
   color: $limoen; 
 }
 .soft-limoen {
-  color: desaturate(lighten(adjust-hue($limoen, 0), 30%), 55%); 
+  color: shift($limoen, $hue: 0deg, $lightness: 30%, $saturation: -55%); 
 }
 .bg-limoen {
-  background-color: desaturate(lighten(adjust-hue($limoen, 0), 40%), 45%); 
+  background-color: shift($limoen, $hue: 0deg, $lightness: 40%, $saturation: -45%); 
 }
 .bg-writing-limoen {
-  background-color:desaturate(lighten(adjust-hue($limoen, 0), 62%), 35%);
+  background-color:shift($limoen, $hue: 0deg, $lightness: 62%, $saturation: -35%);
   border-top-color: $limoen; 
 }
 .border-limoen {
@@ -210,10 +213,10 @@
   color: $fuchsia; 
 }
 .bg-fuchsia {
-  background-color: desaturate(lighten(adjust-hue($fuchsia, 5), 35%), 40%); 
+  background-color: shift($fuchsia, $hue: 5deg, $lightness: 35%, $saturation: -40%); 
 }
 .soft-fuchsia {
-  color: desaturate(lighten(adjust-hue($fuchsia, 5), 25%), 30%); 
+  color: shift($fuchsia, $hue: 5deg, $lightness: 25%, $saturation: -30%); 
 }
 .border-fuchsia {
   border-color: $fuchsia; 
@@ -229,13 +232,13 @@
   color: $oranje; 
 }
 .soft-oranje {
-  color: desaturate(lighten(adjust-hue($oranje, 0), 20%), 5%); 
+  color: shift($oranje, $hue: 0deg, $lightness: 20%, $saturation: -5%); 
 }
 .bg-oranje {
-  background-color: desaturate(lighten(adjust-hue($oranje, 10), 25%), 0); 
+  background-color: shift($oranje, $hue: 10deg, $lightness: 25%, $saturation: -0%); 
 }
 .bg-writing-oranje {
-  background-color:desaturate(lighten(adjust-hue($oranje, 0), 60%), 35%);
+  background-color:shift($oranje, $hue: 0deg, $lightness: 60%, $saturation: -35%);
   border-top-color: $oranje; 
 }
 .border-oranje {
@@ -252,17 +255,17 @@
   color: $groen; 
 }
 .soft-groen {
-  color: desaturate(lighten(adjust-hue($groen, -15), 25%), 20%); 
+  color: shift($groen, $hue: -15deg, $lightness: 25%, $saturation: -20%); 
 }
 .bg-groen {
-  background-color: desaturate(lighten(adjust-hue($groen, -15), 35%), 5%); 
+  background-color: shift($groen, $hue: -15deg, $lightness: 35%, $saturation: -5%); 
 }
 .bg-writing-groen {
-  background-color:desaturate(lighten(adjust-hue($groen, 0), 65%), 35%);
+  background-color:shift($groen, $hue: 0deg, $lightness: 65%, $saturation: -35%);
   border-top-color: $groen; 
 }
 .border-groen {
-  border-color: desaturate($groen, 0%); 
+  border-color: shift($groen, $saturation: -0%); 
 }
 .body-groen {
   background: $groen; 
@@ -275,7 +278,7 @@
   color: $yigal; 
 }
 .bg-yigal {
-  background-color: lighten($yigal, 50%); 
+  background-color: shift($yigal, $lightness: 50%); 
 }
 .border-yigal {
   border-color: $yigal; 
@@ -290,10 +293,10 @@
   color: $ossen; 
 }
 .soft-ossen {
-  color: desaturate(lighten(adjust-hue($ossen, 0), 35%), 20%); 
+  color: shift($ossen, $hue: 0deg, $lightness: 35%, $saturation: -20%); 
 }
 .bg-ossen {
-  background-color: desaturate(lighten(adjust-hue($ossen, 0), 45%), 20%); 
+  background-color: shift($ossen, $hue: 0deg, $lightness: 45%, $saturation: -20%); 
 }
 .border-ossen {
   border-color: $ossen; 
@@ -308,13 +311,13 @@
   color: $bruin; 
 }
 .soft-bruin {
-  color: desaturate(lighten(adjust-hue($bruin, 15), 25%), 5%); 
+  color: shift($bruin, $hue: 15deg, $lightness: 25%, $saturation: -5%); 
 }
 .bg-bruin {
-  background-color: desaturate(lighten(adjust-hue($bruin, 15), 35%), 5%); 
+  background-color: shift($bruin, $hue: 15deg, $lightness: 35%, $saturation: -5%); 
 }
 .bg-writing-bruin {
-  background-color:desaturate(lighten(adjust-hue($bruin, 0), 60%), 35%);
+  background-color:shift($bruin, $hue: 0deg, $lightness: 60%, $saturation: -35%);
   border-top-color: $bruin; 
 }
 .border-bruin {
@@ -330,13 +333,13 @@
   color: $oceaan; 
 }
 .soft-oceaan {
-  color: desaturate(lighten(adjust-hue($oceaan, -10), 35%), 50%); 
+  color: shift($oceaan, $hue: -10deg, $lightness: 35%, $saturation: -50%); 
 }
 .bg-oceaan {
-  background-color: desaturate(lighten(adjust-hue($oceaan, -10), 50%), 50%); 
+  background-color: shift($oceaan, $hue: -10deg, $lightness: 50%, $saturation: -50%); 
 }
 .bg-writing-oceaan {
-  background-color:desaturate(lighten(adjust-hue($oceaan, 0), 72%), 35%);
+  background-color:shift($oceaan, $hue: 0deg, $lightness: 72%, $saturation: -35%);
   border-top-color: $oceaan; 
 }
 .border-oceaan {

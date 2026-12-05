@@ -4,36 +4,31 @@ title: Yigal Duppen
 description: Yigal Duppen develops software
 baseurl: ""
 url: "https://www.publysher.nl"
-absolute_url: "https://www.publysher.nl"
-twitter: https://twitter.com/yduppen
+twitter: https://x.com/yduppen
+twitter_username: yduppen
 
 yigal_payoff: "<span>Yigal Duppen</span>: putting the Dev in DevOps"
 
-google_analytics: "UA-24629686-2"
 
 # Build settings
 markdown: kramdown
 
-exclude: [
-.idea,
-README.md,
-Gemfile,
-Gemfile.lock
-]
-
-gems:
-  - octopress-autoprefixer
-  - jekyll-sitemap
-  - jekyll-redirect-from
-  - jekyll-feed
+exclude:
+  - .idea
+  - Dockerfile
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - docker-compose.yml
+  - vendor
 
 plugins:
+  - jekyll-feed
   - jekyll-redirect-from
+  - jekyll-sitemap
 
 collections:
   projects:
-    output: true
-  writings:
     output: true
 
 # personal information
@@ -47,8 +42,8 @@ birth: July 24, 1977
 nationality: Dutch
 mobile: +31 (0)6 4007 1736
 email: yigal@publysher.nl
-linkedin: http://www.linkedin.com/in/yigalduppen
-github: http://github.com/publysher
+linkedin: https://www.linkedin.com/in/yigalduppen
+github: https://github.com/publysher
 latitude: 52.3673650
 longitude: 4.837779
 kvk: 64271927

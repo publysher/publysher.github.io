@@ -1,13 +1,9 @@
 source "https://rubygems.org"
-ruby RUBY_VERSION
 
-gem "jekyll", "3.8.6"
-
-gem 'octopress-autoprefixer'
+gem "jekyll", "~> 4.4"
 
 group :jekyll_plugins do
-    gem 'jekyll-livereload'
-    gem 'jekyll-sitemap'
-    gem 'jekyll-redirect-from'
-    gem 'jekyll-feed'
+  gem "jekyll-feed", "~> 0.17"
+  gem "jekyll-redirect-from", "~> 0.16"
+  gem "jekyll-sitemap", "~> 1.4"
 end

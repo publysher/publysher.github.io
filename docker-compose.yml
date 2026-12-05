@@ -1,11 +1,11 @@
 services:
   jekyll:
-    image: jekyll/jekyll:3.8.6
+    build: .
     volumes:
       - ".:/srv/jekyll"
     ports:
       - "4000:4000"
-    command: "jekyll serve --watch --drafts"
+      - "35729:35729"
     healthcheck:
       test: wget --no-verbose --spider --tries=1 http://localhost:4000 || exit 1
       interval: 10s

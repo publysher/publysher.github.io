@@ -1,0 +1,20 @@
+/*------------------------------------*\
+  #BASICS-FUNCTIONS
+\*------------------------------------*/
+
+@use "sass:color";
+@use "sass:math";
+
+/// Shift a colour in HSL space.
+///
+/// Replaces the deprecated global adjust-hue()/lighten()/desaturate(). Those
+/// clamped their result to the sRGB gamut; color.adjust() does not, and would
+/// emit things like hsl(25, 55%, 107%). Clamping here keeps the palette
+/// identical to what the old global functions produced.
+@function shift($color, $hue: 0deg, $lightness: 0%, $saturation: 0%) {
+  @return color.change($color,
+    $hue: color.channel($color, "hue", $space: hsl) + $hue,
+    $lightness: math.clamp(0%, color.channel($color, "lightness", $space: hsl) + $lightness, 100%),
+    $saturation: math.clamp(0%, color.channel($color, "saturation", $space: hsl) + $saturation, 100%),
+    $space: hsl);
+}
