@@ -1,0 +1,94 @@
+# Yigal Duppen
+
+Head of Technology · Software Architect
+
+| Personal details |                                                       |
+| ---------------- | ----------------------------------------------------- |
+| Address          | Technoparkstrasse 8, 8005 Zürich                      |
+| Mobile           | +41 79 304 45 92                                      |
+| Email            | yduppen@xs4all.nl                                     |
+| LinkedIn         | linkedin.com/in/yduppen                               |
+| Picture          | <https://tinyurl.com/5yujf6wz>                        |
+| Date of birth    | 24.07.1977                                            |
+| Nationality      | Dutch                                                 |
+| Work permit      | C permit                                              |
+
+## Profile
+
+Software architect and technology executive with more than 25 years in
+software engineering. At Noumena Digital AG in Zurich since 2019,
+responsible first for turning research into a product, and since 2024 for
+the product's go-to-market.
+
+## Professional experience
+
+### Noumena Digital AG, Zurich · 04.2019 – present
+
+Head of Technology · 07.2024 – present
+
+- Responsible for the product's go-to-market; final authority on technical
+  decisions
+- Leads technical presales, discovery and client proposals
+- Client projects include Swiss Stablecoin (FINMA-approved CHF stablecoin),
+  AllUnity (BaFin-approved EUR stablecoin), CKW and N-Ergie (both contract
+  management)
+
+Head of Architecture · 04.2019 – 07.2024
+
+- Turned Noumena's research into a product while the company grew from about
+  15 to over 50 people
+- Set up and initially led the operations department
+- Responsible for developing the company's best practices for engineering
+  and delivery
+
+### Door2doc BV, Netherlands · 08.2015 – present
+
+CTO (side activity, approx. 10%)
+
+- Real-time information for emergency care and out-of-hours GP services
+
+### Publysher BV, Netherlands · since 07.2012 (dormant)
+
+Owner, independent architect and developer
+
+- Clients included eBay Classifieds Group, ING, Sonos, City of Amsterdam and
+  BVA Auctions
+
+### Earlier career, Netherlands · 1998 – 2012
+
+| Period      | Position                                                   |
+| ----------- | ---------------------------------------------------------- |
+| 2009 – 2012 | Software Architect at Virtual Sciences (now part of        |
+|             | Conclusion), an IBM Business Partner.                      |
+| 2004 – 2009 | Co-owner and CTO of Akris BV, a project organisation that  |
+|             | turned into an IBM Business Partner.                       |
+| 2007 – 2008 | Co-founder and CTO of Tressis BV, an online marketing      |
+|             | company.                                                   |
+| 2003 – 2004 | Software Engineer at Finalist IT Group, a project          |
+|             | organisation.                                              |
+| 2002 – 2003 | Senior Software Engineer at Refactive, a startup in legacy |
+|             | software analysis.                                         |
+| 1998 – 2002 | From part-time student to Senior Software Engineer and     |
+|             | Team Lead at Tryllian, a startup in mobile agent           |
+|             | technology.                                                |
+
+Architecture and development for clients including Generali, Transavia, the
+Van Gogh Museum and Schadegarant.
+
+## Education
+
+| Period      | Qualification                                              |
+| ----------- | ---------------------------------------------------------- |
+| 1995 – 2000 | MSc in Computer Science, Vrije Universiteit Amsterdam.     |
+| 1989 – 1995 | Gymnasium diploma (VWO), Vossius Gymnasium, Amsterdam;     |
+|             | comparable to the Swiss Matura.                            |
+
+## Languages
+
+- Dutch: native
+- English: C2
+- German: B1/B2
+
+## References
+
+Available on request.
